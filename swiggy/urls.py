@@ -16,12 +16,14 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
-import instamart,food
+import instamart,food,pharmacy
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('instamart/',include('instamart.urls')),
-    path('food/',include('food.urls'))
+    path('food/',include('food.urls')),
+    path('pharmacy/',include('pharmacy.urls')),
+
 
 
     
